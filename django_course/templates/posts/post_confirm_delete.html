@@ -1,0 +1,12 @@
+{% extends "pages/base.html" %}
+{% block content %}
+<section class="panel narrow">
+  <h1>Delete post?</h1>
+  <p>Are you sure you want to delete “{{ post.title }}”?</p>
+  <form method="post">
+    {% csrf_token %}
+    <button class="button danger" type="submit">Yes, delete</button>
+    <a class="button secondary" href="{% url 'posts:list' %}">Cancel</a>
+  </form>
+</section>
+{% endblock %}

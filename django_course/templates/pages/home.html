@@ -1,0 +1,12 @@
+{% extends "pages/base.html" %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">DJANGO FOUNDATIONS</p>
+  <h1>{{ welcome_message }}</h1>
+  <p>Learn Django by building pages, models, forms and secure user features.</p>
+  <div class="actions">
+    <a class="button" href="{% url 'posts:list' %}">Explore published posts</a>
+    <a class="button secondary" href="{% url 'pages:about' %}">About this course</a>
+  </div>
+</section>
+{% endblock %}
